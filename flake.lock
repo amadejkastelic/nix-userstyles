@@ -19,11 +19,11 @@
     "catppuccin-userstyles": {
       "flake": false,
       "locked": {
-        "lastModified": 1796950282,
-        "narHash": "sha256-us7UTgJZ8hO5j4qU0ijNxYbqvKQPQtp87DnAgNKy9LU=",
+        "lastModified": 1797015300,
+        "narHash": "sha256-WzPHBIa50PZW9kIwqSqrIYRTeV9DhEt4I00gdvQ2AlM=",
         "owner": "catppuccin",
         "repo": "userstyles",
-        "rev": "2400578585ccf4ac9cb91e37f2741656dd94c8cb",
+        "rev": "d53d64cd619b1378d9aeef7f3101007022b6416b",
         "type": "github"
       },
       "original": {
